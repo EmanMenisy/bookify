@@ -1,0 +1,95 @@
+<div class="container-fluid">
+  <div class="row g-4">
+    <div class="col-md-12">
+      <div>
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item active" aria-current="page">
+              Home / Cart
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+    <div class="col-md-9">
+      <div class="table-warapper p-4">
+        <p class="details">product details</p>
+        <table class="table table-bordered text-center w-100">
+          <thead>
+            <tr>
+              <th scope="col">#</th>
+              <th scope="col">Book</th>
+              <th scope="col">Book Name</th>
+              <th scope="col">Amount</th>
+              <th scope="col">Quantity</th>
+              <th scope="col">Cost</th>
+              <th scope="col">Subtotal</th>
+              <th scope="col"></th>
+            </tr>
+          </thead>
+          <tbody>
+            @for (book of BasketBooksList; let i =$index; track i){
+
+            <tr>
+              <td>{{ i + 1 }}</td>
+              <td class="book-img"><img [src]="imgUrl + book.img" alt="" /></td>
+              <td class="name">{{ book.name }}</td>
+              <td class="amount">
+                <a (click)="plusQuantity(book)"
+                  ><i class="fa-solid fa-plus"></i
+                ></a>
+                <input type="text" name="quantity" [value]="book.quantity" />
+                <a (click)="minusQuantity(book)">
+                  <i class="fa-solid fa-minus"> </i>
+                </a>
+              </td>
+              <td class="cost">{{ book.quantity }}</td>
+              <td class="cost">{{ book.price }}</td>
+              <td class="subtotal">{{ book.price * book.quantity }}</td>
+              <td class="delete pointer-event">
+                <a (click)="deleteFromCart(book.bookId)"
+                  ><i class="fa-solid fa-xmark"></i
+                ></a>
+              </td>
+            </tr>
+            } @if (BasketBooksList.length == 0) {
+            <tr>
+              <td colspan="8">
+                <img src="/images/bibliophile-animate.svg" alt="" class="w-25">
+                  <h4 class="noData m-0 p-1">No Books Added Yet</h4> 
+              </td>
+            </tr>
+            }
+          </tbody>
+        </table>
+      </div>
+
+    </div>
+    <div class="col-md-3">
+      <div class="text-center">
+        <div class="card" style="width: 18rem">
+          <ul class="list-group list-group-flush">
+            <div class="text-center card-title">Cart Total Cost</div>
+            <li class="list-group-item">
+              <p>Total :</p>
+              <p>{{ totalPrice }}</p>
+            </li>
+            <li class="list-group-item">
+              <p>Tax :</p>
+              <p>{{ (totalPrice || 0) * 12 / 100 }}</p>
+            </li>
+            <li class="list-group-item">
+              <p>Total Cost :</p>
+              <p *ngIf="totalPrice > 0">{{ totalPrice + totalPrice * 12 / 100 }}</p>
+            </li>
+          </ul>
+        </div>
+        <div style="width: 18rem" class="mt-3">
+          <button class="cart-button" (click)="proceedShippingData()">
+            Proceed <i class="fa-solid fa-cart-plus mx-1 small"></i>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>

@@ -1,0 +1,245 @@
+
+.breadcrumb{
+    background: linear-gradient(to right, #FFE5E5 60%, #F5FFFE, #ffffff );
+}
+
+.breadcrumb-item {
+    font-size: 16px;
+    font-weight: 700;
+    padding: 20px 0;
+    color: var(--purple-color);
+    margin: auto;
+}
+
+.price{
+    display: flex;
+    justify-content: space-between;
+    border-bottom: 2px solid var(--border-color);
+    align-items: center;
+}
+
+.price span{
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--purple-color);
+}
+
+.price .minus{
+    font-size: 22px;
+}
+
+.price-section button{
+    background-color: var(--purple-color) !important;
+    width: 100%;
+    color: white; 
+    border: none !important; 
+    border-radius: 0; 
+}
+
+.price-section input{
+    width: 85px;
+    border-radius: 2px;
+    border: 1px solid rgb(211, 208, 208);
+    padding: 5px;
+}
+
+.dollar{
+     font-size: 18px;
+     font-weight: 600;
+     color: var(--purple-color);
+     display: inline-block;
+     margin-right: 10px;
+}
+
+.price-section span{
+    color: rgb(147, 145, 145);
+    font-size: 18px;
+    display: inline-block;
+    margin: 0 25px;
+    font-weight: 500;
+}
+
+.filteration-list ul{
+    list-style-type: none;
+    padding: 0 !important;
+    margin: 0 !important;
+   
+}
+
+.filteration-list li{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: var(  --purple-color);
+    border-bottom: 2px solid var(--border-color);
+    padding: 10px 0;
+    margin: 10px 0;
+   
+}
+
+.filteration-list li h6{
+    font-size: 16px;
+    font-weight: 800;
+}
+
+.filteration-list li i{
+    font-weight: 500;
+    font-size: 20px;
+    color: var(--purple-color);
+    height: fit-content;
+}
+
+.book-details{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.alphabical , .show{
+   border: none !important;
+   font-size: 12px;
+   color: var(--purple-color);
+   font-weight: 700;
+}
+
+
+.book-caption{
+    text-align: center;
+}
+
+.book-caption h6{
+    color: var(--purple-color);
+    font-size: 14px;
+    font-weight: 500;
+}
+
+
+.book-caption h3{
+    color: var( --gray-color);
+    font-weight: 400;
+    font-size: 12px;
+}
+
+
+.book-caption span{
+    color: var( --orange-color);
+    font-size: 14px;
+    font-weight: 600;
+}
+
+
+img{
+    object-fit: cover;
+    width: 90%;
+    height: 90%;
+}
+
+
+.icons .grid-4 {
+   background-color: white;
+   color: var(--orange-color);
+   margin: 0 20px;
+   font-size: 16px;
+   cursor: pointer;
+       
+}
+
+.grid-3{
+    color: black;
+    cursor: pointer;
+
+}
+
+.book-wrapper{
+    position: relative;
+    box-shadow: rgba(0, 0, 0, 0.16) 0px 1px 4px;
+    height: 350px;
+    padding: 10px 0;
+    overflow: hidden;
+}
+
+
+.book-wrapper img{
+   height: 250px;
+   object-fit: contain;
+
+}
+
+.serach-wrapper{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid var(--border-color);
+    padding: 10px 0;
+}
+
+.btn-secondary{
+    background-color: var(--purple-color);
+    color: white;
+}
+
+
+.icons{
+  position: absolute;
+  visibility: hidden;
+  background-color: var(--orange-color);
+  width: 40px;
+  height: 150px;
+  top: 100%;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.book-wrapper:hover .icons{
+  visibility: visible;
+  cursor: pointer;
+  top: 0;
+  transition: all 2s;
+
+}
+
+.icons a{
+  font-size: 16px;
+  color: white;
+  transition: color 1s;
+}
+
+.see i:hover{
+  color: blue;
+  transition: all 1s;
+}
+
+.add-to-basket i:hover {
+  color: rgb(183, 180, 180);
+    transition: all 1s;
+
+}
+
+.add-to-favourite i:hover {
+  color: rgb(241, 189, 189);
+    transition: all 2s;
+
+}
+
+ .book-wrapper .stock{
+  position: absolute;
+  left: 5px;
+  top: 5px;
+  background-color: var(--orange-color);
+  color: white;
+  width: fit-content;
+  padding: 2px 5px;
+  display: inline-block;
+  font-size: 12px;
+  border-radius: 5px;
+ }
+
+
+.breadcrumb-item a{
+    color: var(--orange-color);
+    text-decoration: none !important;
+}
+
+

@@ -1,0 +1,135 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-12">
+      <nav aria-label="breadcrumb">
+        <ol class="breadcrumb">
+          <li class="breadcrumb-item active" aria-current="page">
+            Cart / Payment
+          </li>
+        </ol>
+      </nav>
+    </div>
+    <div class="col-12 my-2">
+      <div class="mt-3 form-wrapper p-4 w-75 mx-auto">
+  <div>
+    <p class="details">Shipping Details</p>
+  </div>
+
+  <form [formGroup]="checkoutForm" (ngSubmit)="submit()" class="p-4">
+    <div class="row g-3">
+
+      <!-- Name -->
+      <div class="col-md-6">
+        <label class="form-label">Name</label>
+        <input class="form-control" type="text" formControlName="name" />
+
+        @if (checkoutForm.get('name')?.touched && checkoutForm.get('name')?.invalid) {
+          <small class="text-danger">Name is required</small>
+        }
+      </div>
+
+      <!-- Address -->
+      <div class="col-md-6">
+        <label class="form-label">Address</label>
+        <input class="form-control" type="text" formControlName="address" />
+
+        @if (checkoutForm.get('address')?.touched && checkoutForm.get('address')?.invalid) {
+          <small class="text-danger">Address is required</small>
+        }
+      </div>
+
+      <!-- Email -->
+      <div class="col-md-6">
+        <label class="form-label">Email</label>
+        <input class="form-control" type="email" formControlName="email" />
+
+        @if (checkoutForm.get('email')?.touched && checkoutForm.get('email')?.invalid) {
+          <small class="text-danger">Enter a valid email</small>
+        }
+      </div>
+
+      <!-- Phone -->
+      <div class="col-md-6">
+        <label class="form-label">Phone</label>
+        <input class="form-control" type="text" formControlName="phone" />
+
+        @if (checkoutForm.get('phone')?.touched && checkoutForm.get('phone')?.invalid) {
+          <small class="text-danger">Phone is required</small>
+        }
+      </div>
+
+      <!-- City -->
+      <div class="col-md-6">
+        <label class="form-label">City</label>
+        <input class="form-control" type="text" formControlName="city" />
+
+        @if (checkoutForm.get('city')?.touched && checkoutForm.get('city')?.invalid) {
+          <small class="text-danger">City is required</small>
+        }
+      </div>
+
+      <!-- Country -->
+      <div class="col-md-6">
+        <label class="form-label">Country</label>
+        <input class="form-control" type="text" formControlName="country" />
+
+        @if (checkoutForm.get('country')?.touched && checkoutForm.get('country')?.invalid) {
+          <small class="text-danger">Country is required</small>
+        }
+      </div>
+
+      <!-- Card Number -->
+      <div class="col-md-6">
+        <label class="form-label">Card Number</label>
+        <input class="form-control" type="text" formControlName="cardNumber" />
+
+        @if (checkoutForm.get('cardNumber')?.touched && checkoutForm.get('cardNumber')?.invalid) {
+          <small class="text-danger">Card number must be 16 digits</small>
+        }
+      </div>
+
+      <!-- CVV -->
+      <div class="col-md-6">
+        <label class="form-label">CVV</label>
+        <input class="form-control" type="text" formControlName="cvv" />
+
+        @if (checkoutForm.get('cvv')?.touched && checkoutForm.get('cvv')?.invalid) {
+          <small class="text-danger">CVV must be 3 digits</small>
+        }
+      </div>
+
+      <!-- Basket ID (Hidden) -->
+      <div class="col-12 d-none">
+        <label class="form-label">Basket ID</label>
+        <input
+          class="form-control"
+          type="number"
+          formControlName="basketId"
+        />
+      </div>
+
+      <!-- Submit -->
+      <div class="col-12 text-center">
+        <button class="cart-button" type="submit">Submit</button>
+      </div>
+
+    </div>
+  </form>
+</div>
+    </div>
+  </div>
+</div>
+
+<p-dialog  [(visible)]="visible"  [modal]="true"  [breakpoints]="{ '90px': '70vw', '640px': '70vw' }" [closable]="false">
+        <div class="text-center">
+        <div>
+            <p>Payment Successfully</p>
+        </div>
+        <div class="w-50 mx-auto">
+            <img src="/images/Payment Information (1).gif" alt="" class="w-100 mx-auto">
+        </div>
+     </div>
+  <ng-template #footer class="text-center">
+        <p-button label="Close" [text]="true" severity="secondary" (click)="close()" />
+    </ng-template>
+</p-dialog>

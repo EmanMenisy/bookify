@@ -1,0 +1,115 @@
+.carousel-inner {
+  background: linear-gradient(to right, #f9dada, #f7fffe);
+  height: 600px;
+}
+
+
+.feature-img-wrapper {
+ background-color: rgb(255, 250, 250);
+ padding: 15px;
+ width: 320px;
+}
+
+.feature-img-wrapper .feature-img{
+  height: 450px;
+  width: 100% !important;
+}
+
+.feature-caption h3 {
+  font-size: 36px;
+  font-weight: 600;
+  color: var(--purple-color);
+  margin-bottom: 30px;
+  position: relative;
+
+}
+
+.feature-caption h3::before {
+  position: absolute;
+  content: "";
+  bottom: -8px;
+  left: 0;
+  width: 80px;
+  height: 2px;
+  background-color: var(--orange-color);
+}
+.feature-caption span {
+  font-size: 12px;
+  color: gray;
+  display: block;
+}
+
+.feature-caption h4{
+  font-size: 28px;
+  color: var(--purple-color);
+  font-weight: 700;
+}
+
+
+.feature-caption p {
+  color: #898787;
+  font-size: 12px;
+  font-weight: 300;
+}
+
+.feature-caption h6 {
+  font-weight: 600;
+  color: var(--orange-color);
+  font-size: 18px;
+}
+
+.feature-caption button {
+  color: var(--purple-color);
+  padding: 7px 15px;
+  border-radius: 5px;
+  background-color: transparent;
+  border: 1px solid var(--purple-color);
+  font-size: 12px;
+}
+
+.carousel-control-prev-icon,
+.carousel-control-next-icon {
+  background-color: white;
+  border-radius: 50%;
+  border: 1px solid var(--orange-color) !important;
+  background-image: none !important;
+  color: var(--orange-color);
+  padding: 3px;
+}
+
+.button-style {
+  position: relative !important;
+  border-radius: 50% !important;
+  background-color: var(--gray-color) !important;
+  padding: 5px;
+  height: 8px !important;
+  width: 8px !important;
+  opacity: 1;
+  margin-right: 12px !important;
+}
+
+.button-style.active {
+  background-color: var(--orange-color) !important;
+}
+
+.button-style.active::before {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 15px;
+  height: 15px;
+  background-color: #ffffff;
+  border: 1px solid var(--orange-color);
+  border-radius: 50%;
+  z-index: -1;
+  padding: 12px;
+}
+
+
+@media screen and (max-width: 768px) {
+ .responsive-wrapper{
+    display: none;
+  }
+}

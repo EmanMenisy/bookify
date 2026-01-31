@@ -1,0 +1,84 @@
+.log-img{
+    width: 90%;
+    margin: auto;
+    text-align: center;
+}
+
+.log-img img{
+    width: 90px;
+    height: 50px;
+    text-align: center;
+}
+
+.log-caption p{
+    color: #09093799;
+    // color: red;
+    font-weight: 600;
+    font-size: 16px;
+}
+
+.log-caption h6{
+    font-size: 24px !important;
+    font-weight: bold;
+}
+
+label{
+    font-size: 12px;
+    font-weight: 700;
+}
+
+input{
+    background-color: var(--input-color);
+    padding: 8px;
+}
+
+input::placeholder{
+    font-size: 12px;
+}
+
+.forget , .form-check-label
+{
+    color: var(--main-color) !important;
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 14px;
+}
+
+
+
+.btn-style{
+    outline: none;
+    border: none;
+    padding: 8px 0 !important;
+}
+
+.Log-In-button{
+    background-color: var(--button-back-color) !important;
+    color: white !important;
+    z-index: 99999999999;
+
+}
+
+.Register{
+  outline: 1px solid var(--main-color) !important;
+  color: var(--main-color);
+  background-color: transparent !important;
+}
+
+.Register:hover{
+  background-color: var(--main-color) !important;
+  color: rgb(250, 243, 243);
+}
+
+.password{
+    position: relative;
+}
+
+.fa-eye{
+ position: absolute;
+ right: 10px;
+ top: 63%;
+ cursor: pointer;
+ font-family: 'Font Awesome 5 Free' !important;
+}
+

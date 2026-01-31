@@ -1,0 +1,37 @@
+<div class="container-fluid px-4 my-4">
+<div class="row align-items-center">
+  <div class="col-6">
+      <div class="caption px-4">
+          <span>Categories</span>
+          <p>Explore our Top Categories</p>
+        </div>
+  </div>
+<div class="col-6">
+    <div class="custom-arrows d-flex gap-2 ">
+    <button class="circle-btn white" (click)="goNext($event)">
+     <i class="fa-solid fa-arrow-left"></i>
+    </button>
+    <button class="circle-btn red" (click)="goBack($event)">
+      <i class="fa-solid fa-arrow-right"></i>
+    </button>
+  </div>
+</div>
+</div>
+  <p-carousel class="bookComponent-carousel" #categoryCarousel [value]="BookCategories" [numVisible]="5" [numScroll]="5" [circular]="true">
+              <ng-template let-category #item>
+                  <div class="m-2 p-4">
+                      <div class="mb-4">
+                          <div class="relative mx-auto img-wrapper">
+                              <img [src]="'https://book-web-site.runasp.net/' + category.img" [alt]="category.name" class="category-img" />
+                          </div>
+                      </div>
+                      <p class="mb-4 font-medium text-center categ-name">{{category.name}}</p>
+                  </div>
+              </ng-template>
+  </p-carousel>
+     <div class="read-button text-center">
+          <button routerLink="/category"> View More <i class="fa-solid fa-arrow-right"></i></button>
+    </div>
+</div>
+
+

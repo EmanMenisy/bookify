@@ -1,0 +1,227 @@
+.new-release {
+  height: 700px;
+  background-color: #fcecec;
+}
+
+::ng-deep .p-carousel-prev,
+::ng-deep .p-carousel-next {
+  display: block !important;
+  background: #000 !important;
+}
+
+.release-caption {
+  text-align: center;
+}
+
+.release-caption span {
+  color: var(--gray-color);
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.release-caption h4 {
+  font-weight: 700;
+  font-size: 28px;
+  color: var(--purple-color);
+  margin-top: 10px;
+  position: relative;
+}
+
+.release-caption h4::after,
+.release-caption h4::before {
+  position: absolute;
+  content: "";
+  background-color: #e0e0e0;
+  width: 580px;
+  height: 1px;
+  top: 50%;
+}
+
+.release-caption h4::after {
+  right: 20px;
+}
+
+.release-caption h4::before {
+  left: 20px;
+}
+
+
+@media screen and (max-width: 768px) {
+ .release-caption h4::after,
+.release-caption h4::before {
+    display: none;
+  }
+}
+
+.release-carousal {
+  position: relative;
+  height: 800px;
+}
+
+::ng-deep .release-carousal .p-iconwrapper {
+  display: none !important;
+}
+
+::ng-deep .release-carousal .p-carousel-content-container {
+  overflow: unset;
+  height: fit-content;
+}
+
+::ng-deep .release-carousal .p-carousel-indicator-button {
+  height: 10px;
+  width: 10px;
+  border-radius: 50%;
+  background-color: var(--gray-color);
+  margin-right: 10px !important;
+  position: relative;
+  z-index: 1;
+  margin: 0 10px;
+}
+
+::ng-deep .release-carousal .p-carousel-indicator-active button::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 15px;
+  height: 15px;
+  background-color: transparent;
+  border: 1px solid var(--orange-color);
+  border-radius: 50%;
+  z-index: 999;
+  padding: 12px;
+}
+
+::ng-deep .release-carousal .p-carousel-indicator-active button {
+  background-color: var(--orange-color);
+}
+
+::ng-deep .release-carousal .p-carousel-indicator-list {
+  position: absolute;
+  right: 50%;
+  bottom: -56px;
+}
+
+.release-img-wrapper {
+  background-color: white;
+  padding: 20px 0;
+  box-shadow: rgba(0, 0, 0, 0.15) 0px 5px 15px 0px;
+  width: 250px;
+  height: 300px;
+  margin: auto;
+  position: relative;
+  overflow: hidden;
+}
+
+.release-img-wrapper .release-book{
+  width: 80% !important;
+  height: 100%;
+
+}
+
+.icons{
+  position: absolute;
+  visibility: hidden;
+  background-color: var(--orange-color);
+  width: 40px;
+  height: 150px;
+  top: 100%;
+  right: 0;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+.release-img-wrapper:hover .icons{
+  visibility: visible;
+  cursor: pointer;
+  top: 0;
+  transition: all 2s;
+
+}
+
+.icons a{
+  font-size: 16px;
+  color: white;
+  transition: color 1s;
+}
+
+.see i:hover{
+  color: blue;
+  transition: all 1s;
+}
+
+.add-to-basket i:hover {
+  color: rgb(116, 114, 116);
+    transition: all 1s;
+
+}
+
+.add-to-favourite i:hover {
+  color: rgb(247, 183, 183);
+    transition: all 2s;
+
+}
+
+// .release-book {
+//   height: 280px;
+//   object-fit: contain;
+//   width: 100%;
+// }
+
+.book-caption {
+  text-align: center;
+}
+
+.book-caption h6 {
+  color: var(--purple-color);
+  font-size: 14px;
+}
+
+.book-caption span {
+  color: var(--gray-color);
+  font-weight: 400;
+  font-size: 12px;
+}
+
+.book-caption p {
+  color: var(--orange-color);
+  font-size: 14px;
+  font-weight: 600;
+}
+
+.book-description {
+  text-align: center;
+}
+
+.release-footer {
+  border-top: 1px solid #e0e0e0 !important;
+}
+
+.release-footer a {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--orange-color);
+  cursor: pointer;
+  text-decoration: none;
+}
+
+ .release-img-wrapper span{
+  position: absolute;
+  left: 5px;
+  top: 5px;
+  background-color: var(--orange-color);
+  color: white;
+  width: fit-content;
+  padding: 2px 5px;
+  display: inline-block;
+  font-size: 12px;
+  border-radius: 5px;
+ }
+
+ .toast-center-screen {
+  top: 50% !important;
+  left: 50% !important;
+  transform: translate(-50%, -50%) !important;
+}

@@ -1,0 +1,124 @@
+
+.breadcrumb-wrapper{
+    background-image: url(/images/ChatGPT\ Image\ Jan\ 18\,\ 2026\,\ 10_55_56\ PM.png);
+    background-position: center center;
+    background-size: cover;
+    height: 320px;
+    background-repeat: no-repeat;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.breadcrumb-wrapper{
+   h3{
+    font-size: 46px;
+    color: var(--purple-color);
+    font-weight: 700;
+    margin: 15px 0;
+   }
+   p{
+    font-weight: 600;
+    a{
+      text-decoration: none !important;
+      color: var(--purple-color);
+      font-size: 18px; 
+    }
+   }
+   span{
+    color: var(--main-color);
+   }
+}
+
+.details-wrapper{
+    display: flex;
+    justify-content: space-around;
+    background-color: #FBECE8;
+    border-radius: 18px;
+    z-index: 9999;
+    transition: background-color 1s ease-in-out;
+   .address-details{
+    h6{
+        color: var(--purple-color);
+        font-size: 26px;
+        font-weight: 700;
+        transition: color 1s ease-in-out;
+    }
+    p{
+       color: rgb(87, 86, 86);
+       font-size: 16px; 
+       font-weight: 400;
+       transition: color 1s ease-in-out;
+    }
+   } 
+
+
+   .icon-wrapper{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 1px solid var(--orange-color);
+    background-color:#FBECE8; ;
+    height: fit-content;
+    padding: 25px;
+    border-radius: 12px;
+    background-color: white;
+    i{
+      font-size: 24px;
+      color: var(--orange-color);
+    }
+   }
+}
+
+ .details-wrapper:hover {
+  background-color: var(--orange-color);
+
+  & .address-details h6,
+  & .address-details p {
+    color: white;
+  }
+}
+
+.Form-Wrapper{
+    background-color: #FBECE8;
+    border-radius: 10px;
+    text-align: center;
+    
+    p{
+      font-size: 36px;
+      color: var(--purple-color);
+      font-weight: 800;
+      margin-bottom: 15px;
+      text-align: center;
+      text-transform: uppercase;
+    }
+  }
+
+  .form-control{
+    padding: 14px !important;
+    border-right: none !important;
+    box-shadow: unset !important;
+    outline: unset !important;
+  }
+   .form-control:focus{
+    border: unset !important;
+   }
+
+   .form-control::placeholder{
+    font-size: 12px;
+    font-weight: 500;
+   }
+
+  .input-group-text{
+    background-color: #FFFFFF !important;
+  }
+
+  .form-button{
+    background-color: var(--orange-color);
+    color: white;
+    border-radius: 8px;
+    padding: 14px;
+    font-size: 14px;
+    font-weight: 600;
+  }

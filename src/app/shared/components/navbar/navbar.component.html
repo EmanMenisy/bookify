@@ -1,0 +1,42 @@
+<nav class="navbar navbar-expand-lg bg-body-white px-5">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#">
+        <img src="/images/A 2.png" alt="" class="nav-img">
+    </a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav me-auto mx-auto mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" routerLink="home" routerLinkActive="active" >HOME</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" routerLink="/product"    routerLinkActive="active" >BOOKS</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" routerLink="/home/relase"  routerLinkActive="active" >NEW RELEASE</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" routerLink="/contact"  routerLinkActive="active" >CONTACT US</a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link" aria-current="page" routerLink="/about"  routerLinkActive="active">ABOUT US</a>
+        </li>
+      </ul>
+      <div class="d-flex icons align-items-center" >
+         <a routerLink="/cart" class="cart"><i class="fa-solid fa-bag-shopping"><span class="number">  {{ cartCount$ | async }} </span> </i></a> 
+        <a routerLink="/favourite"><i class="fa-solid fa-heart"></i></a>
+         <a>
+          <div class="dropdown">
+          <button class="btn btn-secondary dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">
+            <i class="fa-solid fa-user"></i>
+          </button>
+          <ul class="dropdown-menu">
+            <li><button class="dropdown-item" (click)="LogOut()">Log Out </button></li>
+          </ul>
+        </div></a>
+      </div>
+    </div>
+  </div>
+</nav>

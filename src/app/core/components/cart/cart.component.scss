@@ -1,0 +1,150 @@
+
+.breadcrumb{
+    background: linear-gradient(to right, #FFE5E5 60%, #F5FFFE, #ffffff );
+}
+
+.breadcrumb-item {
+    font-size: 16px;
+    font-weight: 700;
+    padding: 20px 0;
+    color: var(--purple-color);
+    margin: auto;
+}
+
+
+.table-warapper {
+  background: linear-gradient(to right, #FFE5E5 60%, #F5FFFE, #fefcfc) !important;
+  width:80%;
+  border-radius: 5px;  
+}
+th{
+   font-size: 12px;
+   font-weight: 800;
+   color: var(--purple-color);
+}
+.header-table{
+    font-size: 16px;
+    font-weight: 800px;
+    color: var(--purple-color);
+
+}
+.transparent-table {
+    background-color: transparent !important;
+}
+.book-img img{
+    width:100px;
+    height: 100px;
+    object-fit: contain;
+}
+
+.details{
+   font-size: 16px;
+   font-weight: 600;
+   color: var(--purple-color);
+}
+
+.cost , .subtotal , .name{
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--purple-color);
+}
+
+.amount i{
+  background-color: var(--purple-color);
+  color: white;
+  padding: 5px;
+}
+
+.fa-plus{
+
+    border-radius: 3px 0 0 3px;
+
+}
+
+.fa-minus{
+    border-radius: 0 3px 3px 0;
+}
+
+.amount input{
+    width: 30px;
+    border-radius: 3px;
+    text-align: center;
+    margin: 0 3px;
+    border: none;
+}
+
+td {
+    vertical-align: middle;
+    white-space: nowrap;
+  }
+
+.table > :not(caption) > * > * {
+    background-color: unset !important;
+    box-shadow: unset !important;
+}
+
+
+.form-wrapper{
+      background: linear-gradient(to bottom, #FFE5E5 60%, #F5FFFE, #f6e3e3) !important;
+      width: 80%;
+}
+
+label{
+    font-size: 12px;
+    color: var(--purple-color);
+    font-weight: 600;
+    margin-top: 14px;
+}
+
+
+input:focus{
+    outline: none !important;
+    border: none !important;
+}
+
+.card{
+     background: linear-gradient(to bottom, #FFE5E5 , #F5FFFE, #fefcfc) !important;
+}
+
+
+.list-group-item{
+    display: flex !important;
+    justify-content: space-between !important;
+    font-size: 12px; 
+    font-weight: 600; 
+    color: var(--purple-color);
+    background-color: unset !important;
+}
+
+.card-title{
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--purple-color);
+    padding: 15px;
+}
+
+
+.cart-button{
+    background-color: var(--orange-color);
+    color: white;
+    font-size: 12px;
+    border: none;
+    width: 200px;
+    padding: 5px 10px;
+
+}
+
+.noData{
+    color: var(--purple-color);
+    font-weight: 600;
+    font-size: 18px;
+    margin-top: 10px;
+}
+
+.fa-xmark{
+    cursor: pointer;
+    color: red;
+    font-size: 18px;
+    font-weight: 800;
+}
+

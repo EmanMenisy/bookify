@@ -1,0 +1,28 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@200..800&display=swap');
+@import url('https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.0/css/all.min.css');
+
+
+
+
+*{
+    font-family: Manrope !important;
+    box-sizing: border-box !important;
+}
+
+i{
+  font-family: 'Font Awesome 6 Free' !important;
+}
+
+:root{
+  --button-back-color: #EF6B4A;
+  --main-color: #6251DD;
+  --input-color: #F4F4FF;
+  --orange-color: #ED553B;
+  --purple-color:#393280;
+  --gray-color: #7A7A7A;
+  --border-color:#E0E0E0
+}
+.toast-container{
+  position: fixed;
+}

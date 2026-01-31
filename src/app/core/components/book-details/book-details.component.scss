@@ -1,0 +1,89 @@
+
+.book-img img{
+  height: 500px;
+  width: 350px;
+}
+
+.book-details h2 {
+  font-size: 36px;
+  font-weight: 700;
+  color: var(--purple-color);
+}
+
+.book-details h3 {
+  font-size: 18px;
+  font-weight: 400;
+  color: var(--gray-color);
+  margin: 15px 0;
+}
+
+.book-details h4{
+  font-size: 28px;
+  font-weight: 800;
+  color: black;
+  margin: 15px 0;
+}
+
+.book-details h5{
+  font-size: 16px;
+  font-weight: 600;
+  color: var(--orange-color);
+}
+
+.button-wrapper {
+  display: flex;
+}
+
+.add-to-cart button {
+  background-color: var(--orange-color) !important;
+  color: white;
+  border: none;
+  padding: 5px 15px;
+  height: 40px;
+  font-weight: 600;
+}
+
+.quantity input {
+  text-align: center;
+  width: 140px;
+}
+
+.quantity {
+  display: flex;
+  position: relative;
+  padding: 2px 0;
+}
+
+.plus,
+.minus {
+  background-color: var(--orange-color);
+  position: absolute;
+  width: 50px;
+  color: white;
+}
+
+.plus {
+  left: 0;
+}
+
+.minus {
+  right: 0;
+}
+
+.category-img{
+  height: 100px;
+  width: 100px;
+  border-radius: 5px;
+}
+
+.related-category{
+  color: var(--purple-color);
+  font-size: 22px;
+  font-weight: 700;
+}
+
+.category-info p{
+  font-weight: 600;
+  color: var(--purple-color);
+  margin: 10px 0;
+}

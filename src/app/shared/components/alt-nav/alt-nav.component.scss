@@ -1,0 +1,136 @@
+.nav-img{
+    height: 45px;
+    width: 45px;
+}
+
+
+.navbar-nav li a {
+    font-size: 13px;
+    font-weight: 500;
+    position: relative;
+}
+
+.icon-wrapper{
+    justify-content: end !important;
+}
+.icons{
+   width: fit-content;
+}
+
+.icons a{
+    position: relative;
+    z-index: 5;
+    margin-right: 15px;
+    width: 30px !important;
+    text-align: center;
+}
+
+.navbar-nav li a::after , .icons a::after {
+    position: absolute;
+    content: " ";
+    right: -10px;
+    top: 50%;
+    transform: translateY(-50%);
+    height: 13px;
+    background-color: #D1D1D1;
+    width: 1px;
+}
+
+.active{
+    color: var(--orange-color) !important;
+    font-weight: 600 !important;
+    background-color: rgb(239, 238, 238);
+    border-radius: 5px;
+    
+}
+
+.icons i{
+    color: var(--purple-color) !important;
+}
+
+.offcanvas{
+    width: 240px !important;
+}
+
+.canvas-button{
+    border: none !important;
+    outline: none !important;
+    background-color: unset !important;
+    box-shadow: none !important;
+}
+
+.toggle{
+    color: var(--orange-color) !important;
+    background-color: white !important;
+    font-size: 28px;
+}
+
+.cart{
+    position: relative;
+    
+}
+
+.number{
+  position: absolute;
+  background-color: rgb(235, 63, 63);
+  border-radius: 50%;
+  display: block;
+  color: rgb(242, 243, 244);
+  width:15px;
+  height:15px;
+  top: -15px;
+  left: 5px;
+  z-index: 99;
+  text-align: center !important;
+  font-size: 10px;
+  display: flex;
+  padding: 2px;
+  justify-content: center;
+  align-items: center;
+}
+
+.dropdown button{
+    border: unset;
+    background-color: unset;
+    width: fit-content !important;
+    padding: 0 !important;
+    text-align: center;
+}
+
+.dropdown-toggle::after {
+  display: none !important;
+}
+
+.dropdown  .dropdown-item{
+    width: fit-content;
+}
+
+.nav-item{
+    margin: 8px 0;
+}
+
+.nav-link i{
+    margin: 0 6px !important;
+}
+
+.dropdown-menu{
+    padding: 0 !important; 
+    min-width: 60px !important;
+}
+
+.dropdown-item{
+    font-weight: 600;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .brand {
+    display: none !important;
+  }
+
+ .icons{
+    width: 100% !important;
+    justify-content: start !important;
+    align-items: start !important;
+ }
+}

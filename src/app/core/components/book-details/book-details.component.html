@@ -1,0 +1,31 @@
+<div class="container">
+    <div class="row mt-5  gy-3">
+        <div class="col-md-4">
+            <div class="book-img">
+                <img [src]="imagesUrl + book.imageUrl" alt="">
+            </div>
+        </div>
+          <div class="col-md-8">
+            <div class="book-details">
+                <h2>{{book.title}}</h2>
+                <h3>{{book.authorName}}</h3>
+                <h4>{{book.price | currency}}</h4>
+                <p class="text-muted my-3 fw-medium pe-5">{{book.description | slice:0:400}}</p>
+            </div>
+            <div class="button-wrapper my-3">
+                <div class="add-to-cart">
+                    <button class="btn btn-info me-5" (click)="addToCart(book.id)"><span><i class="fa-solid fa-basket-shopping mx-1"></i></span> Add To Cart </button>
+                </div>
+            </div>
+             <p class="related-category my-4">Related category</p>
+                <div class="row">
+                @for (category of book.categories; track $index) {
+                <div class="col-2 category-info">
+                    <img [src]="imagesUrl + category.categoryImg" alt="" class="category-img">
+                    <p >{{category.name}}</p>
+                </div>
+                }
+                </div>
+        </div>
+    </div>
+</div>

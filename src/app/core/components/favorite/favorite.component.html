@@ -1,0 +1,28 @@
+<div class="container-fluid">
+        <div class="mt-5 text-center">
+           <nav aria-label="breadcrumb">
+                <ol class="breadcrumb">
+                    <li class="breadcrumb-item active" aria-current="page"> Home / Favourite Books </li>
+                </ol>
+          </nav>
+        </div>
+        <div class="row px-4">
+        @for (book of  FavouriteBook; let i = $index ; track i){
+            <div class="col-md-2 g-3">
+            <div class="book-wrapper p-3">
+                <div class="text-center">
+                     <img [src]="imgUrl + book.img" alt="" class="w-75">
+                </div>
+                <div class="book-caption py-3">
+                        <h6>{{book.name}}</h6>
+                </div>
+             <div class="icons text-center">
+                <a class="see" [routerLink]="['/book/', book.bookId]"><i class="fa-solid fa-eye"></i></a>
+                <a class="add-to-basket" (click)="addToCart(book.bookId)"><i class="fa-solid fa-basket-shopping"></i></a>
+                <a class="delete-basket" (click)="deleteBook(book.bookId)"><i class="fa-solid fa-trash"></i></a>
+             </div>
+            </div>
+        </div>
+        }
+    </div> 
+    </div>

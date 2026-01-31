@@ -1,0 +1,102 @@
+
+.article{
+    background-color: #F7FCFC;
+}
+
+.article-captions span{
+  font-size: 13px;
+  color: var(--gray-color);
+  font-weight: 500;
+  height: 600px;
+}
+.article-captions h3{
+    font-size: 40px;
+    font-weight: 600;
+    color: #173F5F;
+    width: fit-content;
+    margin: auto;
+    position: relative;
+}
+
+.article-captions{
+    width: 90%;
+    text-align: center !important;
+    margin: auto;
+}
+
+.article-captions h3::before{
+    content: "";
+    position: absolute;
+    left: 120%;
+    top: 50%;
+    width: 500px;
+    height: 1px;
+    background-color: rgb(220, 217, 217)
+}
+
+.article-captions h3::after{
+    content: "";
+    position: absolute;
+    right: 120%;
+    top: 50%;
+    width: 500px;
+    height: 1px;
+    background-color: rgb(220, 217, 217)
+}
+
+
+.article-description span{
+    font-size: 11px;
+    font-weight: 400;
+    color: #74642F;
+}
+
+
+.article-description p {
+    color: #173F5F;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 300;
+}
+
+.card{
+    border: none !important;
+    padding: 25px;
+    background-color: transparent !important;
+}
+
+.card-footer{
+    background-color: transparent !important;
+}
+
+.article-icons{
+    text-align: end;
+    margin: 5px 0;
+}
+
+.article-icons .bi{
+    font-size: 10px;
+    margin: 0 5px;
+    color: #173F5F;
+}
+
+.article-button{
+    text-align: center;
+    width: 90%;
+    margin: auto;
+}
+.article-button button{
+    padding: 10px 15px;
+    color: #173F5F;
+    border: 1px solid #C0C0C0;
+    border-radius: 5px; 
+    background-color: transparent;
+      
+}
+
+
+
+
+
+
+

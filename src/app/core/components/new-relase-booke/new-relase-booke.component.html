@@ -1,0 +1,49 @@
+<section class="new-release my-5">
+  <div class="release-caption py-3">
+    <span class="text-uppercase">Some quality items</span>
+    <h4>New Release Books</h4>
+  </div>
+  <div>
+    <p-carousel
+      class="release-carousal"
+      #topCarousel
+      [value]="bookLists"
+      [numVisible]="5"
+      [numScroll]="2"
+      [circular]="true"
+      [showNavigators]="true"
+      [showIndicators]="true"
+      [responsiveOptions]="responsiveOptions"
+    >
+      <ng-template let-book #item>
+        <div class="m-2 p-4 book-description">
+          <div class="mb-3">
+            <div class="relative release-img-wrapper">
+              <span *ngIf="book.Stock == 0">Out Of Stock</span>
+              <img
+                [src]="imgUrl + book.imageThumbnailUrl"
+                [alt]="book.title"
+                class="release-book"
+              />
+              <div class="icons">
+              <a class="see" [routerLink]="['/book/', book.id]"><i class="fa-solid fa-eye"></i></a>
+              <a class="add-to-basket mx-2" (click)="addToCart(book.id)"><i class="fa-solid fa-basket-shopping"></i></a>
+              <a class="add-to-favourite" (click)="addToFavourite(book.id)"><i class="fa-solid fa-heart"></i></a>
+             </div>
+            </div>
+          </div>
+          <div class="mb-4 book-caption">
+            <h6>{{ book.authorName }}</h6>
+            <span> {{ book.title }} </span>
+            <p class="my-1">{{ book.price | currency }}</p>
+          </div>
+        </div>
+      </ng-template>
+    </p-carousel>
+  </div>
+  <div class="release-footer my-4 text-end p-3">
+    <a routerLink="/product"
+      >View All Product <i class="fa-solid fa-arrow-right"></i
+    ></a>
+  </div>
+</section>

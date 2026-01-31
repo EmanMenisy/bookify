@@ -1,0 +1,21 @@
+.main-nav{
+    background-color: var(--purple-color);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    height: 40px;
+}
+
+.main-nav > div{
+    height: fit-content ;
+}
+
+
+.bi{
+    margin: 0 8px;
+    font-size: 12px;
+}
+
+
+

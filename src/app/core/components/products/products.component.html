@@ -1,0 +1,172 @@
+<div class="container-fluid">
+  <div class="row">
+    <div class="col-md-12">
+      <div class="mt-5 text-center">
+        <nav aria-label="breadcrumb">
+          <ol class="breadcrumb">
+            <li class="breadcrumb-item active" aria-current="page">
+              <a routerLink="/home" routerLinkActive="active"> Home</a> / Books
+            </li>
+          </ol>
+        </nav>
+      </div>
+    </div>
+    <div class="col-md-3 px-5">
+      <div class="serach-wrapper py-3">
+        <input
+          type="text"
+          placeholder="search"
+          [(ngModel)]="searchWord"
+          class="me-3 form-control"
+        />
+        <button class="btn btn-secondary" (click)="getAllBooks()">
+          Search
+        </button>
+      </div>
+      <div>
+        <div class="price py-2">
+          <span> Price </span>
+          <span class="minus"> - </span>
+        </div>
+        <div class="price-section my-4">
+          <div class="d-flex justify-content-between">
+            <div>
+              <small class="dollar">$</small>
+              <input type="text" name="firstprice" [(ngModel)]="MinPrice" />
+            </div>
+            <span> To </span>
+            <div>
+              <small class="dollar">$ </small>
+              <input type="text" name="secondPrice" [(ngModel)]="MaxPrice" />
+            </div>
+          </div>
+          <button class="btn btn-info d-block mt-4" (click)="getAllBooks()">
+            Filter
+          </button>
+        </div>
+      </div>
+      <div class="filteration-list mt-4">
+        <ul>
+          <li>
+            <h6>Product type</h6>
+            <i class="fa-solid fa-plus"></i>
+          </li>
+          <li>
+            <h6>Availability</h6>
+            <i class="fa-solid fa-plus"></i>
+          </li>
+          <li>
+            <h6>Brand</h6>
+            <i class="fa-solid fa-plus"></i>
+          </li>
+          <li>
+            <h6>Color</h6>
+            <i class="fa-solid fa-plus"></i>
+          </li>
+          <li>
+            <h6>Material</h6>
+            <i class="fa-solid fa-plus"></i>
+          </li>
+        </ul>
+      </div>
+    </div>
+    <div class="col-md-9">
+      <div class="book-details mt-4 px-3">
+        <div>
+          <select
+            class="form-select alphabical"
+            aria-label="Default select example"
+            [(ngModel)]="sortWord"
+            (change)="getAllBooks()"
+          >
+            <option value="true" selected>Sort by Alphabetically, A - Z</option>
+            <option value="false">Sort by Alphabetically, Z - A</option>
+          </select>
+        </div>
+
+        <div>
+          <select
+            class="form-select show"
+            aria-label="Default select example"
+            [(ngModel)]="showing"
+            (click)="DisplayBook()"
+          >
+            <option value="20" selected>show: all</option>
+            <option value="10">show: 10</option>
+            <option value="6">show: 6</option>
+            <option value="3">show: 3</option>
+          </select>
+        </div>
+        <div class="grid-icons">
+          <a class="grid-4" (click)="gridthree()"
+            ><i class="fa-solid fa-border-all"></i>
+          </a>
+          <a class="grid-3 mx-2" (click)="gridfour()"
+          ><i class="fa-solid fa-grip-vertical"></i
+          ></a>
+        </div>
+      </div>
+      <div class="container-fluid">
+        <div class="row g-5 p-3">
+          @for (book of bookLists; let i = $index ; track i){
+          <div [class]="gridStyle">
+            <div class="book-wrapper p-3">
+              <span *ngIf="book.Stock == 0" class="stock"> Out Of Stock </span>
+              <div class="text-center icons-wrappers">
+                <img
+                  [src]="imgUrl + book.imageThumbnailUrl"
+                  alt=""
+                  class="w-75"
+                />
+                <div class="icons text-center">
+                  <a class="see" [routerLink]="['/book/', book.id]"
+                    ><i class="fa-solid fa-eye"></i
+                  ></a>
+                  <a class="add-to-basket" (click)="addToCart(book.id)"
+                    ><i class="fa-solid fa-basket-shopping"></i
+                  ></a>
+                  <a class="add-to-favourite" (click)="addToFavourite(book.id)"
+                    ><i class="fa-solid fa-heart"></i
+                  ></a>
+                </div>
+              </div>
+              <div class="book-caption py-2">
+                <h6>{{ book.title }}</h6>
+                <h3>{{ book.authorName }}</h3>
+                <span>{{ book.price | currency }} </span>
+              </div>
+            </div>
+          </div>
+          }
+        </div>
+      </div>
+      <nav aria-label="Page navigation example" class="mt-5">
+        <ul class="pagination w-25 mx-auto">
+          <li class="page-item">
+            <button
+              class="page-link"
+              aria-label="Previous"
+              (click)="previous()"
+              [disabled]="previousflg"
+            >
+              <span aria-hidden="true">&laquo;</span>
+            </button>
+          </li>
+          <li class="page-item">
+            <a class="page-link">{{ pagenumber }}</a>
+          </li>
+          <li class="page-item">
+            <button
+              class="page-link"
+              aria-label="Next"
+              (click)="next()"
+              [disabled]="nextflag"
+            >
+              <span aria-hidden="true">&raquo;</span>
+            </button>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</div>

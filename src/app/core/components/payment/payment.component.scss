@@ -1,0 +1,96 @@
+
+.breadcrumb{
+    background: linear-gradient(to right, #FFE5E5 60%, #F5FFFE, #ffffff );
+}
+
+.breadcrumb-item {
+    font-size: 16px;
+    font-weight: 700;
+    padding: 20px 0;
+    color: var(--purple-color);
+    margin: auto;
+}
+
+
+.form-wrapper{
+      background: linear-gradient(to bottom, #FFE5E5 60%, #F5FFFE, #f6e3e3) !important;
+      width: 80%;
+}
+
+label{
+    font-size: 14px;
+    color: var(--purple-color);
+    font-weight: 600;
+    margin-top: 14px;
+}
+
+
+input:focus{
+    outline: none !important;
+    border: none !important;
+}
+
+.card{
+     background: linear-gradient(to bottom, #FFE5E5 , #F5FFFE, #fefcfc) !important;
+}
+
+
+.list-group-item{
+    display: flex !important;
+    justify-content: space-between !important;
+    font-size: 12px; 
+    font-weight: 600; 
+    color: var(--purple-color);
+    background-color: unset !important;
+}
+
+.card-title{
+    font-size: 16px;
+    font-weight: 600;
+    color: var(--purple-color);
+    padding: 15px;
+}
+
+
+.cart-button{
+    background-color: var(--orange-color);
+    color: white;
+    font-size: 12px;
+    border: none;
+    width: 200px;
+    padding: 5px 10px;
+
+}
+
+.details{
+    color: var(--purple-color);
+    font-weight: bold;
+}
+
+::ng-deep .p-dialog-mask {
+  background: rgba(0, 0, 0, 0.7) !important;
+  z-index: 9999 !important;
+
+}
+
+::ng-deep .p-dialog {
+  background-color: #ffffff !important; 
+  padding: 20px !important;
+  border-radius: 10px;
+  z-index: 10000 !important;
+
+  p{
+    color: var(--purple-color);
+    font-weight: bold;
+    font-size: 32px;
+    margin: 0 !important;
+  }
+}
+
+::ng-deep p-button{
+    background-color: var(--orange-color) !important;
+    border-radius: 3px;
+    color: #F5FFFE;
+    padding: 5px 10px;
+
+}

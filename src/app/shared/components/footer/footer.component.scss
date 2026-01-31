@@ -1,0 +1,48 @@
+.footer{
+    background-color: var(--orange-color);
+    position: relative;
+}
+
+.footer-img img{
+    position: absolute;
+    left: 20px;
+    top: 10px;
+}
+
+.footer h6{
+    color: #FFFFFF;
+    font-size: 18px;
+    font-weight: 600;
+}
+
+ul{
+    margin-top: 40px;
+    padding: 0px;
+}
+
+ul li{
+    list-style-type: none;
+    color: #FFFFFF;
+    font-size: 14px;
+    margin: 10px 0;
+}
+
+
+.footer p{
+    color: #FFFFFF;
+    margin-top: 20px;
+    font-size: 14px;
+    font-weight: 300;
+}
+
+.rights{
+    display: flex;
+    justify-content: space-between;
+    margin-top: 10px;
+}
+
+
+
+
+
+
